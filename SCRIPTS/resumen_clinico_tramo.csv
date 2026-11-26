@@ -1,0 +1,16 @@
+subject_id,perfil_canales,intubado,fio2_tramo,fio2_fuente,fio2_antiguedad_h,dispositivo_o2,fio2_valido_sofa,pao2,pao2_antiguedad_h,pao2_valido_sofa,pao2_calidad,creatinina,creatinina_antiguedad_h,creatinina_valido_sofa,bilirrubina_total,bilirrubina_total_antiguedad_h,bilirrubina_total_valido_sofa,plaquetas,plaquetas_antiguedad_h,plaquetas_valido_sofa,fc_mediana_2h,spo2_mediana_2h,pa_inv_media_mediana_2h,pa_ni_media_mediana_2h,edad,edad_anonimizada,gender,first_careunit,admission_type,egreso
+10045,sin_presion_invasiva,False,28.0,estimada_por_dispositivo,3.6,Nasal Cannula,True,,,False,,1.8,7.7,True,0.1,7.7,True,225.0,7.7,True,53.0,98.0,,60.7,68,False,F,MICU,EMERGENCY,obito
+42075,con_presion_invasiva,True,40.0,registrada,2.4,,True,80.0,4.2,True,arterial,0.8,10.2,True,1.2,10.2,True,99.0,4.4,True,54.5,100.0,104.5,,80,False,M,CCU,EMERGENCY,obito
+43798,con_presion_invasiva,False,40.0,registrada,8.7,,True,148.0,72.7,False,arterial,0.9,3.4,True,,,False,131.0,3.4,True,85.0,97.5,90.5,,61,False,M,SICU,ELECTIVE,alta
+43827,con_presion_invasiva,False,28.0,estimada_por_dispositivo,1.4,Nasal cannula,True,,,False,,0.7,15.1,True,0.9,31.2,False,201.0,15.1,True,81.0,94.0,115.5,102.0,90,True,F,CCU,EMERGENCY,alta
+44083,con_presion_invasiva,False,40.0,registrada,5.6,,True,167.0,12.5,True,arterial,1.0,6.5,True,,,False,92.0,6.5,True,89.0,98.0,71.5,,54,False,M,SICU,ELECTIVE,alta
+10013,con_presion_invasiva,False,70.0,registrada,30.0,,False,81.0,48.3,False,arterial,1.7,55.5,False,0.4,61.0,False,213.0,55.5,False,63.0,70.5,32.5,,87,False,F,MICU,EMERGENCY,obito
+10061,con_presion_invasiva,True,40.0,registrada,3.0,,True,177.0,11.6,True,arterial,0.8,4.5,True,2.7,92.1,False,235.0,11.6,True,90.5,100.0,71.0,,75,False,F,CCU,EMERGENCY,alta
+10083,sin_presion_invasiva,False,28.0,estimada_por_dispositivo,18.9,Nasal Cannula,True,,,False,,0.7,11.4,True,,,False,285.0,11.4,True,83.5,97.5,,65.7,82,False,F,MICU,EMERGENCY,alta
+10124,sin_presion_invasiva,False,100.0,registrada,15.9,,True,100.0,16.4,True,arterial,1.6,2.6,True,0.7,201.4,False,313.0,2.6,True,93.0,92.0,,65.0,83,False,F,CCU,EMERGENCY,obito
+40601,sin_presion_invasiva,False,28.0,estimada_por_dispositivo,1.0,Nasal cannula,True,91.0,29.1,False,arterial,0.8,17.6,True,,,False,219.0,17.6,True,96.0,96.5,,79.0,72,False,F,CCU,EMERGENCY,alta
+41795,sin_presion_invasiva,False,30.0,registrada,3.8,,True,67.0,2.1,True,arterial,0.7,4.9,True,,,False,100.0,4.9,True,79.5,93.0,,82.5,48,False,M,MICU,EMERGENCY,alta
+42033,sin_presion_invasiva,False,28.0,estimada_por_dispositivo,4.8,Nasal cannula,True,129.0,25.2,False,arterial,0.8,8.9,True,,,False,247.0,8.9,True,95.0,98.0,,67.5,85,False,F,CCU,EMERGENCY,obito
+42199,sin_presion_invasiva,False,50.0,registrada,53.5,,False,,,False,,0.6,18.9,True,0.7,65.0,False,286.0,18.9,True,87.5,96.0,,79.0,72,False,F,SICU,EMERGENCY,alta
+42367,sin_presion_invasiva,True,50.0,registrada,7.1,,True,120.0,254.8,False,arterial,0.5,20.8,True,,,False,326.0,20.8,True,77.0,99.0,,63.0,87,False,F,SICU,EMERGENCY,obito
+43870,sin_presion_invasiva,False,28.0,estimada_por_dispositivo,4.0,Nasal cannula,True,,,False,,1.0,2.4,True,0.5,9.5,True,237.0,2.4,True,65.0,99.5,,63.0,88,False,F,SICU,EMERGENCY,obito

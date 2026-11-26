@@ -1,0 +1,14 @@
+subject_id,candidato,canal,tipo,detalle,segundo_en_tramo,inicio_candidato_s
+43827,1,ABP,linea_plana,42 época(s) de 10 s sin variación,1380.0,5103.0
+10013,1,II,linea_plana,173 época(s) de 10 s sin variación,0.0,226390.2
+10013,1,ABP,linea_plana,172 época(s) de 10 s sin variación,0.0,226390.2
+10013,1,ABP,latidos_abp_anormales_tecnicos,95.5 % de latidos con fallas técnicas (de 22),1472.7,226390.2
+10013,2,II,linea_plana,175 época(s) de 10 s sin variación,0.0,224590.2
+10013,2,ABP,linea_plana,167 época(s) de 10 s sin variación,0.0,224590.2
+10013,2,ABP,latidos_abp_anormales_tecnicos,100.0 % de latidos con fallas técnicas (de 7),971.5,224590.2
+10013,3,II,linea_plana,180 época(s) de 10 s sin variación,0.0,222790.2
+10013,3,ABP,linea_plana,180 época(s) de 10 s sin variación,0.0,222790.2
+10013,3,ABP,latidos_abp_insuficientes,menos de 3 latidos detectados,,222790.2
+10013,4,II,linea_plana,163 época(s) de 10 s sin variación,140.0,220990.2
+10013,4,ABP,linea_plana,144 época(s) de 10 s sin variación,150.0,220990.2
+10013,4,ABP,latidos_abp_anormales_tecnicos,31.3 % de latidos con fallas técnicas (de 83),3.2,220990.2

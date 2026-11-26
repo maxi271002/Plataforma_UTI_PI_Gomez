@@ -1,0 +1,68 @@
+﻿categoria,indicador,subgrupo,valor,unidad,numerador,denominador,n,definicion,estado
+Volumen,Pacientes,,100.0,pacientes,,,,Pacientes de la cohorte.,calculado
+Volumen,Admisiones hospitalarias con estadía en UTI,,129.0,admisiones,,,,Admisiones con al menos una estadía en UTI (ICUSTAYS).,calculado
+Volumen,Estadías en UTI,,136.0,estadías,,,,Filas de ICUSTAYS (una admisión puede tener varias).,calculado
+Volumen,Días-paciente en UTI,,605.5341,días,,,136.0,Suma de la duración de todas las estadías en UTI.,calculado
+Mortalidad,Mortalidad en UTI,,21.323529411764707,%,29.0,136.0,136.0,"Fallecimientos en UTI sobre egresos de UTI (estadías). Se cuenta como muerte en UTI la de la última estadía de la admisión, hasta 1 h después del egreso (registro de hora de muerte).",calculado
+Mortalidad,Mortalidad hospitalaria,,31.007751937984494,%,40.0,129.0,129.0,Fallecidos durante la internación (hospital_expire_flag) sobre admisiones con estadía en UTI.,calculado
+Mortalidad,Mortalidad hospitalaria posterior al egreso de UTI,,8.527131782945736,%,11.0,129.0,129.0,"Fallecidos en el hospital que no murieron en la UTI, sobre admisiones con UTI.",calculado
+Mortalidad,Mortalidad bruta por paciente (expire_flag),,,%,,,100.0,No informativa: los 100 pacientes de la Demo tienen expire_flag = 1.,no informativa
+Estancia,Estancia en UTI: media,,4.452456617647059,días,,,136.0,Duración de cada estadía en UTI (ICUSTAYS.los).,calculado
+Estancia,Estancia en UTI: mediana,,2.1114499999999996,días,,,136.0,Duración de cada estadía en UTI (ICUSTAYS.los).,calculado
+Estancia,Estancia en UTI: percentil 25,,1.233525,días,,,136.0,Duración de cada estadía en UTI (ICUSTAYS.los).,calculado
+Estancia,Estancia en UTI: percentil 75,,4.32905,días,,,136.0,Duración de cada estadía en UTI (ICUSTAYS.los).,calculado
+Estancia,Estancia en UTI: máxima,,35.4065,días,,,136.0,Duración de cada estadía en UTI (ICUSTAYS.los).,calculado
+Estancia,Pacientes de larga estadía (> 7 días en UTI),,18.38235294117647,%,25.0,136.0,136.0,Estadías en UTI con más de 7 días sobre el total de estadías.,calculado
+Estancia,Estancia hospitalaria: media,,9.332332041343669,días,,,129.0,"Alta menos admisión, admisiones con UTI.",calculado
+Estancia,Estancia hospitalaria: mediana,,6.634027777777778,días,,,129.0,"Alta menos admisión, admisiones con UTI.",calculado
+Reingreso,Reingreso a UTI dentro de las 48 h del egreso,,0.9345794392523364,%,1.0,107.0,107.0,"Egresos de UTI con vida seguidos de otra estadía en UTI en la misma internación, dentro de las 48 h, sobre egresos de UTI con vida.",calculado
+Reingreso,Reingreso a UTI en la misma internación (cualquier momento),,6.542056074766355,%,7.0,107.0,107.0,Egresos de UTI con vida seguidos de otra estadía en UTI en la misma internación.,calculado
+Ingresos,Admisiones según unidad de ingreso a UTI,CCU,13.178294573643411,%,17.0,129.0,129.0,"Primera unidad de UTI de cada admisión (MICU clínica, SICU quirúrgica, CCU coronaria, TSICU trauma-quirúrgica, CSRU cirugía cardíaca).",calculado
+Ingresos,Admisiones según unidad de ingreso a UTI,CSRU,4.651162790697675,%,6.0,129.0,129.0,"Primera unidad de UTI de cada admisión (MICU clínica, SICU quirúrgica, CCU coronaria, TSICU trauma-quirúrgica, CSRU cirugía cardíaca).",calculado
+Ingresos,Admisiones según unidad de ingreso a UTI,MICU,56.58914728682171,%,73.0,129.0,129.0,"Primera unidad de UTI de cada admisión (MICU clínica, SICU quirúrgica, CCU coronaria, TSICU trauma-quirúrgica, CSRU cirugía cardíaca).",calculado
+Ingresos,Admisiones según unidad de ingreso a UTI,SICU,17.05426356589147,%,22.0,129.0,129.0,"Primera unidad de UTI de cada admisión (MICU clínica, SICU quirúrgica, CCU coronaria, TSICU trauma-quirúrgica, CSRU cirugía cardíaca).",calculado
+Ingresos,Admisiones según unidad de ingreso a UTI,TSICU,8.527131782945736,%,11.0,129.0,129.0,"Primera unidad de UTI de cada admisión (MICU clínica, SICU quirúrgica, CCU coronaria, TSICU trauma-quirúrgica, CSRU cirugía cardíaca).",calculado
+Ingresos,Admisiones según tipo de ingreso,ELECTIVE,6.2015503875969,%,8.0,129.0,129.0,"Tipo de admisión hospitalaria (emergencia, urgente, electiva).",calculado
+Ingresos,Admisiones según tipo de ingreso,EMERGENCY,92.24806201550388,%,119.0,129.0,129.0,"Tipo de admisión hospitalaria (emergencia, urgente, electiva).",calculado
+Ingresos,Admisiones según tipo de ingreso,URGENT,1.550387596899225,%,2.0,129.0,129.0,"Tipo de admisión hospitalaria (emergencia, urgente, electiva).",calculado
+Ingresos,Admisiones según procedencia,CLINIC REFERRAL/PREMATURE,9.30232558139535,%,12.0,129.0,129.0,Lugar de procedencia de la admisión hospitalaria.,calculado
+Ingresos,Admisiones según procedencia,EMERGENCY ROOM ADMIT,62.7906976744186,%,81.0,129.0,129.0,Lugar de procedencia de la admisión hospitalaria.,calculado
+Ingresos,Admisiones según procedencia,PHYS REFERRAL/NORMAL DELI,7.751937984496124,%,10.0,129.0,129.0,Lugar de procedencia de la admisión hospitalaria.,calculado
+Ingresos,Admisiones según procedencia,TRANSFER FROM HOSP/EXTRAM,19.37984496124031,%,25.0,129.0,129.0,Lugar de procedencia de la admisión hospitalaria.,calculado
+Ingresos,Admisiones según procedencia,TRANSFER FROM SKILLED NUR,0.7751937984496124,%,1.0,129.0,129.0,Lugar de procedencia de la admisión hospitalaria.,calculado
+Por unidad,Estancia en UTI: mediana,CCU,2.8833,días,,,19.0,Mediana de la estancia de las estadías que comenzaron en esa unidad.,calculado
+Por unidad,Mortalidad hospitalaria,CCU,23.529411764705884,%,4.0,17.0,17.0,"Fallecidos en la internación, por unidad de primer ingreso a UTI.",calculado
+Por unidad,Estancia en UTI: mediana,CSRU,2.084,días,,,6.0,Mediana de la estancia de las estadías que comenzaron en esa unidad.,calculado
+Por unidad,Mortalidad hospitalaria,CSRU,16.666666666666668,%,1.0,6.0,6.0,"Fallecidos en la internación, por unidad de primer ingreso a UTI.",calculado
+Por unidad,Estancia en UTI: mediana,MICU,1.9252,días,,,77.0,Mediana de la estancia de las estadías que comenzaron en esa unidad.,calculado
+Por unidad,Mortalidad hospitalaria,MICU,30.136986301369863,%,22.0,73.0,73.0,"Fallecidos en la internación, por unidad de primer ingreso a UTI.",calculado
+Por unidad,Estancia en UTI: mediana,SICU,2.4056,días,,,23.0,Mediana de la estancia de las estadías que comenzaron en esa unidad.,calculado
+Por unidad,Mortalidad hospitalaria,SICU,27.272727272727273,%,6.0,22.0,22.0,"Fallecidos en la internación, por unidad de primer ingreso a UTI.",calculado
+Por unidad,Estancia en UTI: mediana,TSICU,1.2762,días,,,11.0,Mediana de la estancia de las estadías que comenzaron en esa unidad.,calculado
+Por unidad,Mortalidad hospitalaria,TSICU,63.63636363636363,%,7.0,11.0,11.0,"Fallecidos en la internación, por unidad de primer ingreso a UTI.",calculado
+Demografía,Edad: mediana,,76.91011990004611,años,,,100.0,Edad a la primera entrada en UTI. Los pacientes de 89 años o más se cuentan como 90 (MIMIC anonimiza su edad).,calculado
+Demografía,Pacientes según edad,< 45,10.0,%,10.0,100.0,100.0,Banda de edad a la primera entrada en UTI.,calculado
+Demografía,Pacientes según edad,45-64,15.0,%,15.0,100.0,100.0,Banda de edad a la primera entrada en UTI.,calculado
+Demografía,Pacientes según edad,65-74,19.0,%,19.0,100.0,100.0,Banda de edad a la primera entrada en UTI.,calculado
+Demografía,Pacientes según edad,75-88,48.0,%,48.0,100.0,100.0,Banda de edad a la primera entrada en UTI.,calculado
+Demografía,Pacientes según edad,≥ 89,8.0,%,8.0,100.0,100.0,Banda de edad a la primera entrada en UTI.,calculado
+Demografía,Pacientes según sexo,Femenino,55.0,%,55.0,100.0,100.0,Sexo registrado en PATIENTS.,calculado
+Demografía,Pacientes según sexo,Masculino,45.0,%,45.0,100.0,100.0,Sexo registrado en PATIENTS.,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,DEAD/EXPIRED,31.007751937984494,%,40.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,SNF,30.232558139534884,%,39.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,HOME,11.627906976744185,%,15.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,HOME HEALTH CARE,10.852713178294573,%,14.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,REHAB/DISTINCT PART HOSP,10.077519379844961,%,13.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,ICF,2.3255813953488373,%,3.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,LONG TERM CARE HOSPITAL,1.550387596899225,%,2.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,HOSPICE-HOME,0.7751937984496124,%,1.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,DISCH-TRAN TO PSYCH HOSP,0.7751937984496124,%,1.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Destino al alta,Admisiones según destino al alta hospitalaria,HOME WITH HOME IV PROVIDR,0.7751937984496124,%,1.0,129.0,129.0,Destino al alta hospitalaria (DEAD/EXPIRED = fallecido).,calculado
+Soporte ventilatorio,Admisiones con ventilación mecánica invasiva,,30.232558139534884,%,39.0,129.0,129.0,"Procedimiento CIE-9-CM 96.70, 96.71 o 96.72 registrado en la internación.",calculado
+Soporte ventilatorio,Admisiones con diagnóstico de neumonía asociada a ventilación,,2.0,admisiones,,,39.0,Diagnóstico CIE-9-CM 997.31. Es un conteo: la tasa por 100 días de ventilación no se calcula porque la Demo clínica no trae los días de ventilación en las tablas usadas.,calculado
+No calculable con los datos disponibles,Tasa de ocupación de camas,,,,,,,No se conoce la capacidad de la unidad y las fechas están desplazadas por paciente (no hay calendario común).,no calculable
+No calculable con los datos disponibles,Rotación de personal / horas extra / ausentismo,,,,,,,No existen en la Demo; requieren datos de la institución.,no calculable
+No calculable con los datos disponibles,Razón de mortalidad estandarizada (SMR),,,,,,,La Demo no trae la mortalidad esperada; hace falta calcular SAPS II o APACHE II con los datos completos.,no calculable
+No calculable con los datos disponibles,Relación enfermero-paciente y médico-paciente observada,,,,,,,La Demo no registra la dotación por turno; se usan los valores de referencia (SATI) en el panel de dotación.,no calculable
+No calculable con los datos disponibles,Extubación no planificada y fracaso de intubación,,,,,,,No hay un registro directo y confiable en las tablas usadas.,no calculable
+No calculable con los datos disponibles,Incidencia de neumonía asociada a ventilación (por 100 días),,,,,,,Faltan los días de ventilación mecánica.,no calculable

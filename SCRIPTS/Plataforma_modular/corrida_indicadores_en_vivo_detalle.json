@@ -1,0 +1,873 @@
+{
+ "protocolo": "tramo de 1800 s simulados, 15 camas, EMISORES VIRTUALES, velocidad x60, 30 actualizaciones, sin reconocer alarmas, benchmark_uti.db sin fallas inyectadas",
+ "alarmas_por_nivel": [
+  {
+   "nivel": "ADVERTENCIA",
+   "cantidad": 31
+  },
+  {
+   "nivel": "CRITICA",
+   "cantidad": 9
+  },
+  {
+   "nivel": "REQUIERE REVISION",
+   "cantidad": 7
+  }
+ ],
+ "alarmas_por_regla": [
+  {
+   "Regla": "TAQUIPNEA",
+   "Alarmas": 18,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": 2.0,
+   "Activas": 1
+  },
+  {
+   "Regla": "HIPOTENSION",
+   "Alarmas": 7,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": 8.0,
+   "Activas": 2
+  },
+  {
+   "Regla": "HIPOTENSION_SEVERA",
+   "Alarmas": 6,
+   "Críticas": 6,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": 4.0,
+   "Activas": 3
+  },
+  {
+   "Regla": "HIPERTENSION_SEVERA",
+   "Alarmas": 4,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": 1.0,
+   "Activas": 0
+  },
+  {
+   "Regla": "PVC_CONGELADA",
+   "Alarmas": 3,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": NaN,
+   "Activas": 3
+  },
+  {
+   "Regla": "HIPOXEMIA",
+   "Alarmas": 2,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": 3.0,
+   "Activas": 0
+  },
+  {
+   "Regla": "HIPOXEMIA_SEVERA",
+   "Alarmas": 2,
+   "Críticas": 2,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": 3.0,
+   "Activas": 1
+  },
+  {
+   "Regla": "SENAL_RESPIRATORIA_PERDIDA",
+   "Alarmas": 2,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": 1.5,
+   "Activas": 0
+  },
+  {
+   "Regla": "DATO_VIEJO_FR",
+   "Alarmas": 1,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": NaN,
+   "Activas": 1
+  },
+  {
+   "Regla": "DATO_VIEJO_SPO2",
+   "Alarmas": 1,
+   "Críticas": 0,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": NaN,
+   "Activas": 1
+  },
+  {
+   "Regla": "TAQUIPNEA_SEVERA",
+   "Alarmas": 1,
+   "Críticas": 1,
+   "Reconocidas": 0,
+   "Reconocidas (%)": 0.0,
+   "Mediana hasta reconocer (min)": NaN,
+   "Mediana de duración (min)": NaN,
+   "Activas": 1
+  }
+ ],
+ "alarmas_por_cama": {
+  "BOX-01": 3,
+  "BOX-02": 6,
+  "BOX-03": 1,
+  "BOX-04": 4,
+  "BOX-06": 3,
+  "BOX-07": 8,
+  "BOX-08": 3,
+  "BOX-09": 7,
+  "BOX-10": 3,
+  "BOX-12": 1,
+  "BOX-14": 5,
+  "BOX-15": 3
+ },
+ "estado_alarmas": {
+  "CERRADA SIN RECONOCER": 34,
+  "ACTIVA SIN RECONOCER": 13
+ },
+ "calidad_por_tipo_y_cama": [
+  {
+   "tipo": "congelado",
+   "cama": 14,
+   "cantidad": 1
+  },
+  {
+   "tipo": "rechazo_rango",
+   "cama": 1,
+   "cantidad": 9
+  },
+  {
+   "tipo": "rechazo_rango",
+   "cama": 2,
+   "cantidad": 415
+  },
+  {
+   "tipo": "rechazo_rango",
+   "cama": 3,
+   "cantidad": 35
+  },
+  {
+   "tipo": "rechazo_rango",
+   "cama": 5,
+   "cantidad": 2
+  },
+  {
+   "tipo": "rechazo_rango",
+   "cama": 6,
+   "cantidad": 421
+  },
+  {
+   "tipo": "rechazo_rango",
+   "cama": 7,
+   "cantidad": 2673
+  },
+  {
+   "tipo": "rechazo_rango",
+   "cama": 8,
+   "cantidad": 2
+  }
+ ],
+ "dispositivos": [
+  {
+   "cama": 1,
+   "dispositivo": "ENF-01",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "POR EVENTO",
+   "ultimo_paquete": "hace 5 min",
+   "paquetes_recibidos": 2,
+   "paquetes_faltantes": 0,
+   "latencia_media": "20 s"
+  },
+  {
+   "cama": 1,
+   "dispositivo": "LAB-01",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 1,
+   "dispositivo": "MON-01",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 1,
+   "dispositivo": "MON-01/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 2,
+   "dispositivo": "ENF-02",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "POR EVENTO",
+   "ultimo_paquete": "hace 24 min",
+   "paquetes_recibidos": 1,
+   "paquetes_faltantes": 0,
+   "latencia_media": "43 s"
+  },
+  {
+   "cama": 2,
+   "dispositivo": "LAB-02",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 2,
+   "dispositivo": "MON-02",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 2,
+   "dispositivo": "MON-02/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 2,
+   "dispositivo": "VENT-02",
+   "tipo": "respirador",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 3,
+   "dispositivo": "ENF-03",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "POR EVENTO",
+   "ultimo_paquete": "hace 26 min",
+   "paquetes_recibidos": 1,
+   "paquetes_faltantes": 0,
+   "latencia_media": "30 s"
+  },
+  {
+   "cama": 3,
+   "dispositivo": "LAB-03",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 3,
+   "dispositivo": "MON-03",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 3,
+   "dispositivo": "MON-03/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 4,
+   "dispositivo": "ENF-04",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 4,
+   "dispositivo": "LAB-04",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 4,
+   "dispositivo": "MON-04",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 4,
+   "dispositivo": "MON-04/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 5,
+   "dispositivo": "ENF-05",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 5,
+   "dispositivo": "LAB-05",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 5,
+   "dispositivo": "MON-05",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 5,
+   "dispositivo": "MON-05/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 6,
+   "dispositivo": "ENF-06",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 6,
+   "dispositivo": "LAB-06",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 6,
+   "dispositivo": "MON-06",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "52 s"
+  },
+  {
+   "cama": 6,
+   "dispositivo": "MON-06/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 7,
+   "dispositivo": "ENF-07",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 7,
+   "dispositivo": "LAB-07",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 7,
+   "dispositivo": "MON-07",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "48 s"
+  },
+  {
+   "cama": 7,
+   "dispositivo": "MON-07/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 7,
+   "dispositivo": "VENT-07",
+   "tipo": "respirador",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 8,
+   "dispositivo": "ENF-08",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 8,
+   "dispositivo": "LAB-08",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 8,
+   "dispositivo": "MON-08",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 8,
+   "dispositivo": "MON-08/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 9,
+   "dispositivo": "ENF-09",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "POR EVENTO",
+   "ultimo_paquete": "hace 22 min",
+   "paquetes_recibidos": 1,
+   "paquetes_faltantes": 0,
+   "latencia_media": "39 s"
+  },
+  {
+   "cama": 9,
+   "dispositivo": "LAB-09",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 9,
+   "dispositivo": "MON-09",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 9,
+   "dispositivo": "MON-09/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 10,
+   "dispositivo": "ENF-10",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 10,
+   "dispositivo": "LAB-10",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 10,
+   "dispositivo": "MON-10",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 10,
+   "dispositivo": "MON-10/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 11,
+   "dispositivo": "ENF-11",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 11,
+   "dispositivo": "LAB-11",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 11,
+   "dispositivo": "MON-11",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 11,
+   "dispositivo": "MON-11/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 12,
+   "dispositivo": "ENF-12",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "POR EVENTO",
+   "ultimo_paquete": "hace 7 min",
+   "paquetes_recibidos": 1,
+   "paquetes_faltantes": 0,
+   "latencia_media": "1 s"
+  },
+  {
+   "cama": 12,
+   "dispositivo": "LAB-12",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 12,
+   "dispositivo": "MON-12",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 12,
+   "dispositivo": "MON-12/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 13,
+   "dispositivo": "ENF-13",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "POR EVENTO",
+   "ultimo_paquete": "hace 4 min",
+   "paquetes_recibidos": 1,
+   "paquetes_faltantes": 0,
+   "latencia_media": "12 s"
+  },
+  {
+   "cama": 13,
+   "dispositivo": "LAB-13",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 13,
+   "dispositivo": "MON-13",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 13,
+   "dispositivo": "MON-13/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 14,
+   "dispositivo": "ENF-14",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 14,
+   "dispositivo": "LAB-14",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 14,
+   "dispositivo": "MON-14",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 14,
+   "dispositivo": "MON-14/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 15,
+   "dispositivo": "ENF-15",
+   "tipo": "enfermeria",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 15,
+   "dispositivo": "LAB-15",
+   "tipo": "laboratorio",
+   "modo": "por evento",
+   "estado": "SIN FLUJO AÚN",
+   "ultimo_paquete": "—",
+   "paquetes_recibidos": 0,
+   "paquetes_faltantes": 0,
+   "latencia_media": "—"
+  },
+  {
+   "cama": 15,
+   "dispositivo": "MON-15",
+   "tipo": "monitor",
+   "modo": "periódico, cada 60 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 31,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  },
+  {
+   "cama": 15,
+   "dispositivo": "MON-15/1s",
+   "tipo": "monitor",
+   "modo": "periódico, cada 1 s",
+   "estado": "EN LÍNEA",
+   "ultimo_paquete": "hace menos de 1 min",
+   "paquetes_recibidos": 1800,
+   "paquetes_faltantes": 0,
+   "latencia_media": "0 s"
+  }
+ ]
+}

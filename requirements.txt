@@ -1,0 +1,8 @@
+# Dependencias de la plataforma (Python 3.10 o superior)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+plotly>=5.18
+streamlit>=1.30
+wfdb>=4.1      # solo como respaldo para leer tramos de señal con otro formato
+pytest>=7.4    # solo para correr las pruebas

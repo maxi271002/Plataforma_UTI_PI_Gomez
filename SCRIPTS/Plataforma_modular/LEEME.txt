@@ -1,0 +1,71 @@
+PLATAFORMA UTI MODULAR (fuentes separadas del motor + central duradera)
+=======================================================================
+Carpeta: SCRIPTS\Plataforma_modular
+
+Qué cambió respecto de Plataforma
+  - Solo existe la fuente basada en la base de datos (reproducción de las 15 camas, repartida en MON/ENF/LAB/VENT).
+    Se quitaron los emisores sintéticos, las semillas, la extensión de cohorte y las fallas de canal.
+  - Los emisores viven en el paquete emisores\ con un contrato documentado (emisores\contrato.py).
+  - servicio_central.py: la central (reloj + emisores + canal + receptor) se crea una sola vez por proceso y la interfaz solo la lee.
+    Ya no se vuelve a armar todo en cada ejecución del script.
+  - escucha_tcp.py y emisor_externo_demo.py: camino de prueba para recibir paquetes de otro proceso.
+
+Cómo correr (Anaconda Prompt)
+  cd SCRIPTS\Plataforma_modular
+  python -m pytest -q                     <- 120 pruebas (no abren el navegador)
+  streamlit run Interfaz_uti_db.py        <- clave: 123
+  En CONFIGURACION: ORIGEN = EMISORES VIRTUALES, INICIAR para que corra el reloj; luego MONITOREO CLINICO.
+
+Registro y trazabilidad (modo REGISTRO Y TRAZABILIDAD de la barra lateral; lógica en registro.py)
+  - BITÁCORA: alarmas, eventos técnicos, calidad de datos y acciones de los operadores en un solo listado cronológico, con filtros.
+  - LÍNEA DE TIEMPO POR CAMA: ingreso, laboratorio, alarmas, eventos y acciones de una cama (y puntajes cada 6 h, opcional).
+  - CICLO DE VIDA DE LAS ALARMAS: activación, reconocimiento y cierre, con tiempos y resumen por regla y por cama.
+  - AUDITORÍA DE ACCIONES: sesiones, corridas, reconocimientos, ingresos/egresos, dotación y traslados de equipos, con hash encadenado
+    (SHA-256) y tabla de solo agregado. El encabezado verifica la cadena; no detecta el borrado de las últimas filas.
+  - PROCEDENCIA DEL DATO: dispositivo, secuencia, instante de emisión y recepción y demora de cada variable.
+  Todo se guarda en plataforma_uti.db (tablas eventos_calidad y auditoria); benchmark_uti.db no se toca.
+  Los eventos técnicos y de calidad solo existen con ORIGEN = EMISORES VIRTUALES (sin receptor no hay paquetes que controlar).
+  Las alarmas se registran mientras MONITOREO CLINICO está abierto.
+  Las pruebas usan una base temporal (conftest.py, variable UTI_PLATAFORMA_DB): no escriben en la plataforma_uti.db real.
+  Para usar otra base: PowerShell  $env:UTI_PLATAFORMA_DB = "C:\ruta\otra.db"
+
+Fichas técnicas de los indicadores (INDICADORES DE GESTION > FICHAS TÉCNICAS; lógica en fichas_kpi.py)
+  - Una ficha por indicador: descripción, unidad, fórmula, frecuencia, fuente, responsables, dónde se calcula y limitaciones.
+  - Cubre los 35 indicadores históricos (MIMIC-III Demo) y los indicadores en vivo del panel general (ocupación, alarmas, gravedad, calidad
+    de datos del enlace). Las históricas toman unidad, estado y subgrupos de kpis_gestion_demo.csv; una prueba verifica que no se desfasen.
+  - No hay metas, rangos de referencia ni semáforos (el campo «meta» lo dice). python fichas_kpi.py exporta fichas_kpi.csv.
+
+Orden de las camas por prioridad de alarmas (MONITOREO CLINICO > VISION GENERAL, selector «ORDEN DE LAS CAMAS»)
+  - «Por número de box» (por defecto, como siempre) o «Por prioridad de alarmas»: críticas, advertencias, fallas técnicas, sin alarma y
+    libres; dentro de cada grupo, primero las sin reconocer, luego las que tienen más alarmas activas y luego el número de box.
+  - Solo usa lo activo en ese momento (no el historial), pero una tarjeta puede cambiar de lugar cuando cambia su alarma. Lógica en
+    presentacion_alarmas.py (orden_por_prioridad).
+
+Estilo visual (18/11/2026; viene de la copia Plataforma_modular_visual)
+  - Solo cambia la apariencia: paleta grafito con acento índigo, tipografía IBM Plex Sans, ingreso en dos paneles, menú lateral con sesión
+    al pie. El modo INDICADORES DE GESTION se muestra como «GESTION DE LA UNIDAD» (el nombre interno no cambió). Alarmas: colores y parpadeo iguales.
+  - Archivos: estilo_visual.py (colores y plantillas), .streamlit\config.toml (tema), correr_plataforma.bat (doble clic para abrir).
+  - Respaldo de la versión anterior de Interfaz_uti_db.py y LEEME.txt: carpeta respaldo_antes_del_estilo_2026-11-18\
+    (para volver: copiar esos dos archivos sobre los actuales y borrar estilo_visual.py y .streamlit\config.toml).
+
+Alarma audible (19/11/2026; lógica en alarma_sonora.py)
+  - Se activa o desactiva en CONFIGURACION, debajo del reloj (interruptor «ALARMA AUDIBLE»). Por defecto está desactivada.
+  - Cada cambio queda en REGISTRO Y TRAZABILIDAD > AUDITORIA DE ACCIONES: quién, perfil, hora real y segundo simulado. El estado actual es
+    el de la última acción registrada, así que se conserva al reiniciar la plataforma. El perfil de Auditoría (solo lectura) no puede cambiarla.
+  - Suena un solo patrón mientras haya una alarma clínica sin reconocer: CRITICA = ráfaga de 5 pulsos agudos; ADVERTENCIA = 3 pulsos más graves.
+    Las fallas técnicas no suenan. Reconocer la alarma la silencia. Con varias camas en alarma no se suman sonidos (el de mayor prioridad).
+  - «PROBAR SONIDO» reproduce una ráfaga de cada prioridad para ajustar el volumen. El navegador solo deja sonar después de un clic en la página.
+
+Rotación de camas (19/11/2026; GESTION DE CAMAS (ADT); lógica en rotacion_camas.py)
+  - Reemplaza al cartel «protocolo de higiene: 120 min de desinfección», que no tenía una fuente normativa o bibliográfica donde apoyarse
+    (las guías revisadas —CDC, ASHES— no fijan un tiempo único). La plataforma ya no modela ningún tiempo de limpieza.
+  - Se sugiere para el próximo ingreso la cama que se desocupó primero, para que las camas roten. El selector de ingreso la muestra primera
+    («sugerida por rotación») y el cuadro ROTACION DE CAMAS lista la cola completa.
+  - Es una sugerencia, no una regla: si se ingresa a otra cama no se advierte nada ni se registra un desvío; esa cama sale de la cola y se sigue
+    sugiriendo la que quedó primera. Ej.: se liberan los boxes 7, 8 y 9 en ese orden; el siguiente ingreso va al 9; la próxima sugerencia sigue
+    siendo el 7. Las camas libres desde el inicio de la corrida van primero (por número de box), porque llevan más tiempo libres.
+
+Documentación: ARQUITECTURA_modular.md (estructura, contrato del paquete, secuencia para adaptar equipos reales, limitaciones).
+Criterios de alarma y validación: CRITERIOS_unificados.md, umbrales_validacion.csv y parametros_validacion.csv (sin cambios).
+La interfaz comparte plataforma_uti.db con la carpeta Plataforma (las pruebas no: usan una base temporal).
+benchmark_uti.db se abre siempre en solo lectura.

@@ -1,0 +1,8 @@
+# Tema de la copia visual (solo apariencia). Streamlit lo toma cuando se ejecuta desde esta carpeta.
+[theme]
+base = "dark"
+primaryColor = "#8E9BE0"
+backgroundColor = "#11151C"
+secondaryBackgroundColor = "#1A202B"
+textColor = "#EEF1F5"
+font = "sans serif"

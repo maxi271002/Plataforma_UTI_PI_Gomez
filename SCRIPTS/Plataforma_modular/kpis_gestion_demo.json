@@ -1,0 +1,19 @@
+{
+  "origen": "MIMIC-III Clinical Database Demo v1.4",
+  "carpeta": "/mnt/user-data/uploads/PROYECTO INTEGRADOR/SCRIPTS/DataBase/mimic-iii-clinical-database-demo-1.4",
+  "sha256_verificado_contra_SHA256SUMS": true,
+  "sha256": {
+    "ADMISSIONS.csv": "487e0b87cc81472cc2eb9ee911b3493c39e15d32e8230cec559907060c009b1c",
+    "ICUSTAYS.csv": "455cd8fd014bd75d9d26ddf8cb116c77ecccee2fe35fea342801a631d94b387b",
+    "PATIENTS.csv": "f65803a46bcb88127574bfd0b70d78d4123783d05bb411e70d4c9629edd7b703",
+    "DIAGNOSES_ICD.csv": "74dc979906bc2172f0cf025271dcd44c7cd52506b297e4b36e63dd40dce923da",
+    "PROCEDURES_ICD.csv": "0a1474dcb7e1bc083cc7b329257e5e85305f3e54ee5b0bedd325b3772806d655"
+  },
+  "advertencias": [
+    "Cohorte de 100 pacientes de la MIMIC-III Demo: es una referencia pública, no la historia de la unidad simulada.",
+    "En la Demo los 100 pacientes tienen expire_flag = 1 (todos fallecieron en algún momento); la mortalidad no es representativa de una UTI general y no debe compararse con valores de la literatura.",
+    "Las fechas están desplazadas por paciente: las duraciones son válidas; ocupación y rotación de camas no se pueden calcular."
+  ],
+  "indicadores": 67,
+  "calculados": 60
+}

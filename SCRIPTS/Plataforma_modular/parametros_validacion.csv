@@ -1,0 +1,26 @@
+clave,valor,descripcion
+persistencia_muestras,2,D3: muestras válidas seguidas que deben cumplir la condición (numéricos del monitor)
+salto_max_s,150,D3: dos muestras a más de este intervalo no cuentan como seguidas
+vigencia_monitor_s,300,Vigencia de un dato de monitor
+vigencia_pni_s,3600,D6: vigencia de la presión no invasiva (antes 4 h)
+vigencia_manual_s,14400,"Vigencia de otros datos manuales (temperatura, GCS, FiO2)"
+vigencia_lab_s,86400,Vigencia del laboratorio
+fr0_spo2_min,94,D5: FR = 0 con SpO2 >= este valor en el mismo minuto = pérdida de señal respiratoria
+pvc_congelada_muestras,10,A11: muestras seguidas de PVC exactamente en 0 para considerarla congelada
+sin_comunicacion_s,120,"A14: FC, SpO2 y FR sin datos nuevos hace más de este tiempo, a la vez = cama sin comunicación"
+tolerancia_fisiologica_s,120,D7: tolerancia antes del inicio esperado (alarmas fisiológicas)
+tolerancia_tecnica_s,360,D7: tolerancia antes del inicio esperado (fallas técnicas)
+prioridad_tecnica_A14,alta,D2: cama sin comunicación
+prioridad_tecnica_A01,media,D2: ECG sin electrodo / FC en 0
+prioridad_tecnica_A02,media,D2: SpO2 desconectada
+prioridad_tecnica_A03,media,D2: pérdida de un canal o dato vencido del monitor
+prioridad_tecnica_A04,media,D2: línea arterial plana o en 0
+prioridad_tecnica_A11,media,D2: dato congelado
+prioridad_tecnica_A05,baja,D2: artefacto de movimiento
+prioridad_tecnica_A06,baja,D2: línea amortiguada
+prioridad_tecnica_A08,baja,D2: deriva del cero
+prioridad_tecnica_A09,baja,D2: valor imposible
+prioridad_tecnica_A10,baja,D2: unidades equivocadas
+prioridad_tecnica_A12,baja,D2: canales redundantes inconsistentes
+prioridad_tecnica_A13,baja,D2: dato manual o de laboratorio vencido
+prioridad_tecnica_C06,baja,D5: FR = 0 con SpO2 normal

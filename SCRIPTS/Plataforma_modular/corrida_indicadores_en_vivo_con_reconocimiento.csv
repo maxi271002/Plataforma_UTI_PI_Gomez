@@ -1,0 +1,18 @@
+﻿ambito,indicador,valor,unidad,nota
+Unidad,Ocupación de camas,100,%,15 de 15 camas
+Unidad,Estancia hasta ahora (promedio),4.4,días,
+Unidad,Camas con NEWS2 ≥ 5,12,camas,
+Unidad,NEWS2 promedio,6.1,puntos,
+Unidad,Camas con qSOFA positivo,5,camas,
+Unidad,SOFA parcial promedio (≥),3.5,puntos,valor mínimo: solo suma componentes con dato
+Alarmas,Alarmas registradas,47,alarmas,
+Alarmas,Alarmas activas,13,alarmas,al final de la corrida
+Alarmas,Tiempo medio hasta reconocer,402 s,s,"operador simulado (regla fija), no mide a una persona"
+Alarmas,Mediana hasta reconocer,9 min,min,"operador simulado (regla fija), no mide a una persona"
+Alarmas,Alarmas sin reconocer,34,alarmas,
+Calidad del enlace,Paquetes recibidos,27596,paquetes,"27534 en flujo + 62 de historia previa (uno por dispositivo, al empezar)"
+Calidad del enlace,Medidas rechazadas,3557,medidas,aceptadas: 149293
+Calidad del enlace,Eventos de calidad,3558,eventos,
+Calidad del enlace,Dispositivos en línea / sin comunicación,32 / 0,dispositivos,62 dispositivos en total
+Calidad del enlace,Paquetes faltantes,0,paquetes,
+Calidad del enlace,Latencia media,enfermeria: 1–43 s; monitor: 0–52 s; respirador: 0–0 s,s,mín–máx por tipo de dispositivo con paquetes

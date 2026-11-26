@@ -1,0 +1,22 @@
+# Base de estado/auditoría que la plataforma crea al correr (se regenera sola)
+SCRIPTS/plataforma_uti.db
+SCRIPTS/plataforma_uti.db-*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Respaldos locales
+respaldo_*/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Resultados que generan los scripts de verificación
+SCRIPTS/Plataforma_modular/resultados_verificacion_*.csv
+SCRIPTS/Plataforma_modular/alarmas_datos_reales_*.csv
+SCRIPTS/Plataforma_modular/validacion_*.csv
