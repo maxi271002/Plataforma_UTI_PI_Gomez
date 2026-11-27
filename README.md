@@ -7,10 +7,13 @@ alarma y puntajes clínicos (NEWS2, qSOFA, SOFA parcial, APACHE II parcial, índ
 indicadores clínicos y de gestión. La interfaz está hecha en Streamlit y los datos salen de una cohorte armada con MIMIC-III Demo y el
 Waveform Matched Subset (ver [DATOS.md](DATOS.md)).
 
-- **Autores:** Maximiliano (Maxi) y Celeste (completar apellidos)
+- **Autores:** Maximo Gomez y Celeste Mendez 
 - **Directores:** Ing. Carlos Olmos y Dr. Francisco Redelico
-- **Licencia:** a definir
-
+- 
+**Acceso rápido para revisores**
+Dirección	https://uti-monitoreo-central.streamlit.app/
+Operador	cualquiera de la lista desplegable 
+Clave de acceso	123
 ## Requisitos
 
 Python 3.10 o superior. Las dependencias están en `requirements.txt`.
